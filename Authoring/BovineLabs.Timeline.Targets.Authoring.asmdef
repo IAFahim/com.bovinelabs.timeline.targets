@@ -1,0 +1,29 @@
+{
+  "name": "BovineLabs.Timeline.Targets.Authoring",
+  "rootNamespace": "BovineLabs.Timeline.Targets.Authoring",
+  "references": [
+    "BovineLabs.Core.Authoring",
+    "BovineLabs.Reaction",
+    "BovineLabs.Reaction.Authoring",
+    "BovineLabs.Reaction.Data",
+    "BovineLabs.Timeline.Authoring",
+    "BovineLabs.Timeline.Core.Authoring",
+    "BovineLabs.Timeline.Data",
+    "BovineLabs.Timeline.Targets",
+    "Unity.Collections",
+    "Unity.Entities",
+    "Unity.Entities.Hybrid",
+    "Unity.Timeline"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": true,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "UNITY_EDITOR"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

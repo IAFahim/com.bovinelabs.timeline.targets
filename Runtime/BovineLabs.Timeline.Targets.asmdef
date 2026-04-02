@@ -1,0 +1,25 @@
+{
+  "name": "BovineLabs.Timeline.Targets",
+  "rootNamespace": "BovineLabs.Timeline.Targets",
+  "references": [
+    "BovineLabs.Core",
+    "BovineLabs.Core.Extensions",
+    "BovineLabs.Reaction.Data",
+    "BovineLabs.Timeline",
+    "BovineLabs.Timeline.Core",
+    "BovineLabs.Timeline.Data",
+    "Unity.Burst",
+    "Unity.Collections",
+    "Unity.Entities",
+    "Unity.Mathematics"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": true,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
